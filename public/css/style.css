@@ -1,0 +1,281 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background: #0f172a;
+    color: #f1f5f9;
+    font-family: "Poppins", sans-serif;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+::-moz-scrollbar {
+    display: none;
+}
+::-ms-scrollbar {
+    display: none;
+}
+::-o-scrollbar {
+    display: none;
+}
+
+.topHeader {
+    width: 100%;
+    height: 50px;
+    color: #d7dadf;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1e293b;
+    padding: 0 20px;
+}
+.topHeader .darkProfile {
+    display: flex;
+    gap: 20px;
+}
+.topHeader .darkProfile img {
+    width: 20px;
+    border-radius: 50%;
+}
+
+section {
+    padding: 0 20px;
+}
+.titleView {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+}
+.titleView h2 {
+    font-size: 18px;
+    color: #d7dadf;
+    font-weight: 500;
+    margin: 0 !important;
+}
+.titleView button a {
+    text-decoration: none;
+    color: #bfc0c0;
+}
+.allCourse {
+    outline: none;
+}
+.breadcamb {
+    margin-bottom: 10px;
+}
+.breadcamb a {
+    font-size: 11px;
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: 300;
+}
+.courseSection {
+    background: #1e293b;
+    padding: 12px;
+    border-radius: 5px;
+}
+.courseFeature {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #5a687e;
+}
+.courseFeature .courseTitle,
+.courseFeature .featureVideo {
+    flex: 1;
+}
+.courseFeature input {
+    width: 100%;
+}
+@media (max-width: 696px) {
+    .courseFeature {
+        flex-direction: column;
+        gap: 0;
+    }
+}
+#addModuleBtn {
+    margin-top: 20px;
+}
+.form-control {
+    width: 100%;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    background: #0f172a;
+    color: #5a687e;
+    margin-bottom: 10px;
+    outline: none;
+}
+.btn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+.btn-primary {
+    background: #2563eb;
+    color: white;
+}
+.btn-success {
+    background: #16a34a;
+    color: white;
+}
+.btn-danger {
+    background: #dc2626;
+    color: white;
+}
+.btn-secondary {
+    background: #334155;
+    color: white;
+}
+.alert {
+    font-weight: 300;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+.alert-danger {
+    color: #db1e31;
+    background-color: #1E293B;
+    border-radius: 8px;
+}
+.alert-success {
+    color: #05aa2b;
+    background-color: #1E293B;
+    border-radius: 8px;
+}
+.cardModule {
+    width: 80%;
+    background: #1e293b;
+    border-radius: 8px;
+    margin: 15px 0;
+    border: 0.5px solid #475569;
+}
+.cardContent {
+    width: 70%;
+    background: #1e293b;
+    border-radius: 8px;
+    margin: 15px 0;
+    border: 0.5px solid #475569;
+}
+label {
+    color: #5a687e;
+    font-size: 12px;
+}
+.module-header,
+.content-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #334155;
+    padding: 10px;
+    border-radius: 6px 6px 0 0;
+    cursor: pointer;
+}
+.module-body,
+.content-body {
+    display: block;
+    padding: 10px;
+}
+.chevron {
+    font-size: 14px;
+    color: #e2e8f0;
+    transition: transform 0.2s;
+}
+.remove-btn {
+    position: absolute;
+    background: #ef4444;
+    border: none;
+    color: #fff;
+    font-size: 13px;
+    cursor: pointer;
+    padding: 2px 6px;
+    border-radius: 3px;
+    margin-left: 13px;
+}
+
+ h1 {
+            text-align: center;
+            font-size: 28px;
+            margin: 30px 0;
+            color: #D7DADF;
+        }
+
+        .palateCourse {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .palateSection {
+            background: #1E293B;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .palateSection:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .course-title {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #c2c2c2;
+        }
+
+        .feature-video {
+            font-size: 14px;
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        .module-card {
+            background: #253249;
+            border-radius: 8px;
+            padding: 10px 15px;
+            color: rgb(236, 236, 236);
+            margin-bottom: 10px;
+        }
+
+        .module-title {
+            font-weight: 500;
+            margin-bottom: 5px;
+            color:  rgb(236, 236, 236);
+        }
+
+        .content-card {
+            background: #172131;
+            border-left: 3px solid #5c6d80;
+            padding: 8px 12px;
+            margin: 5px 0;
+            border-radius: 4px;
+        }
+
+        .content-title {
+            font-weight: 500;
+            color: #acacac;
+            margin-bottom: 3px;
+        }
+
+        .content-info {
+            font-size: 13px;
+            color: #555;
+        }
+
+        .content-info a {
+            color: #4a90e2;
+            text-decoration: none;
+        }
+
+        .content-info a:hover {
+            text-decoration: underline;
+        }
